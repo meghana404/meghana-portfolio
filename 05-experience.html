@@ -1,0 +1,36 @@
+<!-- SECTION 5: 7+ YEARS (dark band). Numbers count up when they scroll into view. Replace [20XX] with your years. -->
+<style>
+.my-yrs{background:var(--my-ink);color:var(--my-bg)}
+.my-yrs .my-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:64px}
+.my-big{font:400 clamp(120px,14vw,170px)/.9 var(--my-serif);letter-spacing:-.03em;color:var(--my-glow)}
+.my-yrs h2{font:400 clamp(30px,3vw,40px)/1.12 var(--my-serif);margin-top:16px;max-width:20ch}
+.my-facts{display:flex;flex-wrap:wrap;gap:32px 56px;margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18)}
+.my-facts b{display:block;font:400 56px/1 var(--my-serif)}
+.my-facts > div > span{display:block;opacity:.72;margin-top:8px;max-width:22ch}
+.my-tl li{display:grid;grid-template-columns:140px 1fr;gap:24px;padding:24px 16px;margin:0 -16px;border-top:1px solid rgba(255,255,255,.18);border-radius:12px;transition:background-color .3s}
+.my-tl li:hover{background:rgba(255,255,255,.05)}
+.my-tl time{opacity:.72;font-variant-numeric:tabular-nums}
+.my-tl b{display:block;font-size:20px;font-weight:600}
+.my-tl span{opacity:.72}
+@media (max-width:560px){.my-tl li{grid-template-columns:1fr;gap:4px}}
+</style>
+
+<section class="my-bleed my-yrs" id="about" aria-labelledby="my-yrs-h">
+  <div class="my-wrap">
+    <div class="my-rv">
+      <p class="my-big" aria-hidden="true"><span data-count="7">7</span>+</p>
+      <h2 id="my-yrs-h"><span class="my-vh" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">7+ </span>years of designing for how people move, through buildings and through software</h2>
+      <div class="my-facts">
+        <div><b><span data-count="30">30</span>+</b><span>products shipped, from enterprise tools to mobile apps</span></div>
+        <div><b>WCAG</b><span>accessibility standards built into every design</span></div>
+      </div>
+    </div>
+    <ol class="my-tl">
+      <li class="my-rv"><time>2023 to now</time><div><b>UI/UX Designer</b><span>Copart, Dallas</span></div></li>
+      <li class="my-rv" style="--d:.08s"><time>[20XX]</time><div><b>MA, Interaction Design</b><span>SCAD</span></div></li>
+      <li class="my-rv" style="--d:.16s"><time>[20XX]</time><div><b>Designer</b><span>WB Solutions</span></div></li>
+      <li class="my-rv" style="--d:.24s"><time>[20XX]</time><div><b>Designer</b><span>Innocito</span></div></li>
+      <li class="my-rv" style="--d:.32s"><time>[20XX]</time><div><b>Bachelor's, Building Sciences</b><span>SPA Delhi</span></div></li>
+    </ol>
+  </div>
+</section>

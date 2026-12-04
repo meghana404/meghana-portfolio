@@ -1,0 +1,69 @@
+<!--
+  MEGHANA YERRA PORTFOLIO, HEADER CODE INJECTION
+  Paste into: Website > Pages > Custom Code > Code Injection > HEADER
+  Colours: Deep teal. Fonts: Instrument Serif (headings) + Manrope (body).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('my-js');</script>
+<style>
+:root{
+  --my-bg:#F6F7F6;        /* page background */
+  --my-ink:#16201F;       /* text, dark bands */
+  --my-muted:#55605E;     /* secondary text */
+  --my-accent:#0F6B66;    /* deep teal */
+  --my-soft:#DFEEEA;      /* soft teal fills */
+  --my-line:#D9DFDD;      /* dividers */
+  --my-glow:#7FD1C4;      /* teal on dark backgrounds */
+  --my-white:#FFFFFF;
+  --my-serif:"Instrument Serif",Georgia,serif;
+  --my-sans:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --my-ease:cubic-bezier(.22,.8,.2,1);
+  --my-max:1280px;
+  --my-pad:5vw;
+}
+
+/* ---- Squarespace: let each code block run edge to edge ---- */
+body:has(.my-bleed){overflow-x:clip;background:var(--my-bg)}
+.page-section:has(.my-bleed){padding:0!important;min-height:0!important}
+.page-section:has(.my-bleed) .content-wrapper{padding:0!important;max-width:none!important}
+.page-section:has(.my-bleed) .content{width:100%!important}
+.page-section:has(.my-bleed) .fluid-engine{row-gap:0!important}
+.page-section:has(.my-bleed) .section-background{display:none}
+.sqs-block:has(.my-bleed),.sqs-block-code:has(.my-bleed){padding:0!important}
+/* The hero has its own nav, so hide Squarespace's header and footer on this page.
+   Delete these two lines to keep them. */
+body:has(.my-hero) #header{display:none!important}
+body:has(.my-foot) #footer-sections{display:none!important}
+
+/* ---- Base, scoped so theme styles don't leak in ---- */
+.my-bleed{box-sizing:border-box;width:100vw;position:relative;left:50%;margin-left:-50vw;
+  background:var(--my-bg);color:var(--my-ink);font:400 17px/1.6 var(--my-sans);-webkit-font-smoothing:antialiased;text-align:left;
+  padding:120px var(--my-pad)}
+.my-bleed *,.my-bleed *::before,.my-bleed *::after{box-sizing:border-box;min-width:0}
+.my-bleed :is(h1,h2,h3,p,ul,ol,figure,blockquote){margin:0;padding:0}
+.my-bleed :is(ul,ol){list-style:none}
+.my-bleed a{color:inherit;text-decoration:none;background-image:none}
+.my-bleed button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+.my-bleed :focus-visible{outline:3px solid var(--my-accent);outline-offset:3px;border-radius:8px}
+.my-wrap{max-width:var(--my-max);margin:0 auto}
+.my-h2{font:400 clamp(40px,4.6vw,56px)/1.05 var(--my-serif);letter-spacing:-.015em;text-wrap:balance}
+.my-lede{color:var(--my-muted);font-size:18px;max-width:58ch;margin-top:16px}
+.my-label{font-size:16px;font-weight:600;color:var(--my-muted);margin-bottom:12px}
+
+/* image slot: shows a label until you paste an image URL into src */
+.my-img{position:relative;overflow:hidden;display:grid;place-items:center;font-size:15px;font-weight:500}
+.my-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--my-ease)}
+.my-img img[src=""],.my-img img:not([src]){display:none}
+
+/* gentle scroll reveal */
+.my-js .my-rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--my-ease),transform .8s var(--my-ease);transition-delay:var(--d,0s)}
+.my-js .my-rv.is-in{opacity:1;transform:none}
+
+@media (max-width:700px){.my-bleed{padding:80px 22px}}
+@media (prefers-reduced-motion:reduce){
+  .my-bleed *,.my-bleed *::before,.my-bleed *::after{animation:none!important;transition:none!important}
+  .my-js .my-rv{opacity:1;transform:none}
+}
+</style>

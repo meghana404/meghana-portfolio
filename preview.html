@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meghana Yerra portfolio</title>
+<style>:root{color-scheme:light}body{margin:0;background:#F6F7F6}html{scroll-behavior:smooth}</style>
+<!--
+  MEGHANA YERRA PORTFOLIO, HEADER CODE INJECTION
+  Paste into: Website > Pages > Custom Code > Code Injection > HEADER
+  Colours: Deep teal. Fonts: Instrument Serif (headings) + Manrope (body).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('my-js');</script>
+<style>
+:root{
+  --my-bg:#F6F7F6;        /* page background */
+  --my-ink:#16201F;       /* text, dark bands */
+  --my-muted:#55605E;     /* secondary text */
+  --my-accent:#0F6B66;    /* deep teal */
+  --my-soft:#DFEEEA;      /* soft teal fills */
+  --my-line:#D9DFDD;      /* dividers */
+  --my-glow:#7FD1C4;      /* teal on dark backgrounds */
+  --my-white:#FFFFFF;
+  --my-serif:"Instrument Serif",Georgia,serif;
+  --my-sans:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --my-ease:cubic-bezier(.22,.8,.2,1);
+  --my-max:1280px;
+  --my-pad:5vw;
+}
+
+/* ---- Squarespace: let each code block run edge to edge ---- */
+body:has(.my-bleed){overflow-x:clip;background:var(--my-bg)}
+.page-section:has(.my-bleed){padding:0!important;min-height:0!important}
+.page-section:has(.my-bleed) .content-wrapper{padding:0!important;max-width:none!important}
+.page-section:has(.my-bleed) .content{width:100%!important}
+.page-section:has(.my-bleed) .fluid-engine{row-gap:0!important}
+.page-section:has(.my-bleed) .section-background{display:none}
+.sqs-block:has(.my-bleed),.sqs-block-code:has(.my-bleed){padding:0!important}
+/* The hero has its own nav, so hide Squarespace's header and footer on this page.
+   Delete these two lines to keep them. */
+body:has(.my-hero) #header{display:none!important}
+body:has(.my-foot) #footer-sections{display:none!important}
+
+/* ---- Base, scoped so theme styles don't leak in ---- */
+.my-bleed{box-sizing:border-box;width:100vw;position:relative;left:50%;margin-left:-50vw;
+  background:var(--my-bg);color:var(--my-ink);font:400 17px/1.6 var(--my-sans);-webkit-font-smoothing:antialiased;text-align:left;
+  padding:120px var(--my-pad)}
+.my-bleed *,.my-bleed *::before,.my-bleed *::after{box-sizing:border-box;min-width:0}
+.my-bleed :is(h1,h2,h3,p,ul,ol,figure,blockquote){margin:0;padding:0}
+.my-bleed :is(ul,ol){list-style:none}
+.my-bleed a{color:inherit;text-decoration:none;background-image:none}
+.my-bleed button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+.my-bleed :focus-visible{outline:3px solid var(--my-accent);outline-offset:3px;border-radius:8px}
+.my-wrap{max-width:var(--my-max);margin:0 auto}
+.my-h2{font:400 clamp(40px,4.6vw,56px)/1.05 var(--my-serif);letter-spacing:-.015em;text-wrap:balance}
+.my-lede{color:var(--my-muted);font-size:18px;max-width:58ch;margin-top:16px}
+.my-label{font-size:16px;font-weight:600;color:var(--my-muted);margin-bottom:12px}
+
+/* image slot: shows a label until you paste an image URL into src */
+.my-img{position:relative;overflow:hidden;display:grid;place-items:center;font-size:15px;font-weight:500}
+.my-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--my-ease)}
+.my-img img[src=""],.my-img img:not([src]){display:none}
+
+/* gentle scroll reveal */
+.my-js .my-rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--my-ease),transform .8s var(--my-ease);transition-delay:var(--d,0s)}
+.my-js .my-rv.is-in{opacity:1;transform:none}
+
+@media (max-width:700px){.my-bleed{padding:80px 22px}}
+@media (prefers-reduced-motion:reduce){
+  .my-bleed *,.my-bleed *::before,.my-bleed *::after{animation:none!important;transition:none!important}
+  .my-js .my-rv{opacity:1;transform:none}
+}
+</style>
+
+</head><body>
+<!-- SECTION 1: HERO (dark). Paste into a Code block in the first section of your home page. -->
+<style>
+.my-hero{background:var(--my-ink);color:var(--my-bg);padding-top:0;padding-bottom:112px;overflow:hidden;isolation:isolate;min-height:100svh;display:flex;flex-direction:column}
+.my-hero .my-wrap{width:100%;position:relative;z-index:1;display:flex;flex-direction:column;flex:1}
+.my-net{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.my-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:28px 0}
+.my-logo{font:400 32px/1 var(--my-serif);letter-spacing:-.02em}
+.my-logo span{color:var(--my-glow)}
+.my-links{display:flex;flex-wrap:wrap;gap:4px 32px;font-weight:500;font-size:16px}
+.my-links a{position:relative;padding:10px 0}
+.my-links a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:1.5px;background:var(--my-glow);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--my-ease)}
+.my-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.my-social{display:flex;gap:10px}
+.my-social a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;font-weight:700;font-size:15px;transition:background-color .25s,border-color .25s,color .25s}
+.my-social a:hover{background:var(--my-glow);border-color:var(--my-glow);color:var(--my-ink)}
+.my-social svg{width:18px;height:18px}
+
+.my-hero__body{margin-top:auto;padding-top:96px}
+.my-hero h1{font:400 clamp(54px,7.4vw,108px)/1 var(--my-serif);letter-spacing:-.02em}
+.my-line{display:block;overflow:hidden;padding-bottom:.08em}
+.my-line > span{display:inline-block;transition:transform 1s var(--my-ease);transition-delay:var(--d,0s)}
+.my-cx{color:var(--my-glow);letter-spacing:.06em;white-space:nowrap}
+.my-cx .my-ch{display:inline-block;transition:transform 1.1s var(--my-ease),opacity .6s;transition-delay:calc(.55s + var(--i)*35ms)}
+
+.my-hero__row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:32px 56px;margin-top:72px;padding-top:32px;position:relative}
+.my-hero__row::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(255,255,255,.18);transform-origin:left;transition:transform 1.2s var(--my-ease) .9s}
+.my-hero__row > *{transition:opacity .8s var(--my-ease),transform .8s var(--my-ease);transition-delay:calc(1.1s + var(--i,0)*.12s)}
+.my-hi{font-size:20px;font-weight:600;line-height:1.4;max-width:18ch}
+.my-sum{font-size:18px;color:rgba(255,255,255,.74);max-width:46ch}
+.my-roles p{color:rgba(255,255,255,.74)}
+.my-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.my-chips span{padding:10px 20px;border-radius:999px;background:rgba(255,255,255,.08);color:var(--my-soft);font-weight:600;transition:background-color .25s,color .25s}
+.my-chips span:hover{background:var(--my-glow);color:var(--my-ink)}
+
+/* load sequence, only with JS */
+.my-js .my-hero:not(.is-ready) .my-line > span{transform:translateY(105%)}
+.my-js .my-hero:not(.is-ready) .my-ch{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:.2}
+.my-js .my-hero:not(.is-ready) .my-hero__row::before{transform:scaleX(0)}
+.my-js .my-hero:not(.is-ready) .my-hero__row > *{opacity:0;transform:translateY(14px)}
+
+@media (max-width:760px){.my-links{display:none}.my-hero__body{padding-top:64px}.my-hero{min-height:0}}
+</style>
+
+<header class="my-bleed my-hero" id="top">
+  <canvas class="my-net" aria-hidden="true"></canvas>
+  <div class="my-wrap">
+    <nav class="my-nav" aria-label="Main">
+      <a class="my-logo" href="#top" aria-label="Meghana Yerra, home">my<span>.</span></a>
+      <div class="my-links"><a href="#work">Work</a><a href="#about">About</a><a href="#explorations">Explorations</a><a href="#contact">Contact</a></div>
+      <div class="my-social">
+        <a href="mailto:YOUR@EMAIL.COM" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a href="https://www.linkedin.com/in/meghanayerra" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        <a href="https://www.instagram.com/YOUR-HANDLE" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+      </div>
+    </nav>
+
+    <div class="my-hero__body">
+      <h1 aria-label="Turning complexity into clear structure">
+        <span class="my-line" aria-hidden="true"><span style="--d:.1s">Turning <span class="my-cx" data-my-scatter>complexity</span></span></span>
+        <span class="my-line" aria-hidden="true"><span style="--d:.22s">into clear</span></span>
+        <span class="my-line" aria-hidden="true"><span style="--d:.34s">structure</span></span>
+      </h1>
+      <div class="my-hero__row">
+        <p class="my-hi" style="--i:0">Hi, I'm Meghana, a product designer in Dallas.</p>
+        <p class="my-sum" style="--i:1">I find clarity in messy, complex problems. I combine research, systems thinking and AI to explore ideas, move faster and make better-informed design decisions.</p>
+        <div class="my-roles" style="--i:2">
+          <p>Open to roles in</p>
+          <div class="my-chips"><span>UX/UI design</span><span>Product design</span><span>UX research</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- SECTION 2: PROBLEMS I'M SOLVING (4 projects)
+     For each card: change href to the project page, and paste your image URL into src="". -->
+<style>
+.my-proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:32px;margin-top:56px}
+.my-card{display:flex;flex-direction:column;border-radius:28px;background:var(--my-soft);overflow:hidden;
+  transition:transform .5s var(--my-ease),box-shadow .5s var(--my-ease)}
+.my-card .my-img{aspect-ratio:16/10;background:rgba(0,0,0,.06);color:rgba(22,32,31,.6)}
+.my-card__txt{padding:40px 48px 48px}
+.my-org{font-size:15px;font-weight:600;color:var(--my-muted)}
+.my-card h3{font:400 clamp(32px,3.2vw,42px)/1.05 var(--my-serif);letter-spacing:-.01em;margin-top:10px}
+.my-card__q{font-size:18px;margin-top:16px;max-width:42ch}
+.my-go{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-weight:600;font-size:18px;color:var(--my-accent)}
+.my-go svg{width:20px;height:20px;transition:transform .35s var(--my-ease)}
+.my-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(22,32,31,.45)}
+.my-card:hover .my-img img{transform:scale(1.04)}
+.my-card:hover .my-go svg{transform:translateX(6px)}
+@media (max-width:700px){.my-card__txt{padding:28px 24px 32px}}
+</style>
+
+<section class="my-bleed" id="work" aria-labelledby="my-work-h">
+  <div class="my-wrap">
+    <h2 class="my-h2 my-rv" id="my-work-h">Problems I'm solving</h2>
+    <p class="my-lede my-rv" style="--d:.08s">Four projects where the work was less about screens and more about untangling how people actually get things done.</p>
+
+    <div class="my-proj">
+      <a class="my-card my-rv" href="/dmv-payment-automation">
+        <div class="my-img"><span>DMV Payment Automation image</span><img src="" alt="DMV Payment Automation screens"></div>
+        <div class="my-card__txt">
+          <p class="my-org">Copart, lead designer</p>
+          <h3>DMV Payment Automation</h3>
+          <p class="my-card__q">Reconciling DMV invoices was slow, manual work. How do we automate it without taking control away from the people who check it?</p>
+          <span class="my-go">Enter password <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+
+      <a class="my-card my-rv" style="--d:.1s" href="/ai-image-review">
+        <div class="my-img"><span>AI Image Review image</span><img src="" alt="AI Image Review screens"></div>
+        <div class="my-card__txt">
+          <p class="my-org">Copart</p>
+          <h3>AI Image Review</h3>
+          <p class="my-card__q">AI flags vehicle photos, but people still decide. How do we help reviewers trust, check and correct it quickly?</p>
+          <span class="my-go">Enter password <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+
+      <a class="my-card my-rv" href="/g2-lot-maintenance">
+        <div class="my-img"><span>G2 Lot Maintenance image</span><img src="" alt="G2 Lot Maintenance screens"></div>
+        <div class="my-card__txt">
+          <p class="my-org">Copart internal portal</p>
+          <h3>G2 Lot Maintenance</h3>
+          <p class="my-card__q">An information-heavy lot page that people know by heart. How do we make it clearer without breaking their habits?</p>
+          <span class="my-go">Enter password <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+
+      <a class="my-card my-rv" style="--d:.1s" href="/project-four">
+        <div class="my-img"><span>Project four image</span><img src="" alt="Project four screens"></div>
+        <div class="my-card__txt">
+          <p class="my-org">[Company]</p>
+          <h3>[Project four]</h3>
+          <p class="my-card__q">[The problem in one or two sentences, ending with the question you set out to answer.]</p>
+          <span class="my-go">Enter password <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: DESIGN SYSTEM (featured project)
+     The specimen on the right is interactive: click a colour swatch to retheme the buttons and field. -->
+<style>
+.my-ds{padding-top:0}
+.my-ds__box{background:var(--my-soft);border-radius:32px;padding:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px;align-items:center}
+.my-ds__tag{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--my-accent)}
+.my-ds__tag svg{width:18px;height:18px}
+.my-ds h2{margin-top:14px}
+.my-ds__p{font-size:19px;color:var(--my-muted);margin-top:18px;max-width:46ch}
+.my-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.my-pills span{padding:8px 16px;border-radius:999px;background:var(--my-white);font-weight:600;font-size:15px}
+.my-stats{display:flex;flex-wrap:wrap;gap:40px;margin-top:36px;padding-top:28px;border-top:1px solid rgba(22,32,31,.14)}
+.my-stats b{display:block;font:400 40px/1 var(--my-serif)}
+.my-stats span{color:var(--my-muted);display:block;margin-top:6px}
+.my-cta{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;background:var(--my-ink);color:var(--my-bg)!important;font-weight:600;margin-top:36px;transition:background-color .25s,transform .25s}
+.my-cta:hover{background:var(--my-accent);transform:translateY(-2px)}
+
+.my-spec{--sp:var(--my-accent);background:var(--my-white);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:24px;box-shadow:0 30px 60px -40px rgba(22,32,31,.4)}
+.my-sw{display:flex;gap:10px}
+.my-sw button{flex:1;height:64px;border-radius:12px;border:1px solid rgba(0,0,0,.08);position:relative;transition:transform .3s var(--my-ease)}
+.my-sw button:hover{transform:translateY(-3px)}
+.my-sw button[aria-pressed="true"]::after{content:"";position:absolute;inset:-5px;border-radius:15px;border:2px solid var(--my-ink)}
+.my-type{display:flex;align-items:baseline;gap:20px;border-bottom:1px solid var(--my-line);padding-bottom:20px}
+.my-type b{font:400 56px/1 var(--my-serif)}
+.my-type span{color:var(--my-muted);font-size:15px}
+.my-btns{display:flex;flex-wrap:wrap;gap:12px}
+.my-btns button{padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;min-height:44px;transition:background-color .3s,color .3s,border-color .3s,transform .2s}
+.my-btns button:active{transform:scale(.96)}
+.my-bleed .my-b1{background:var(--sp);color:#fff}
+.my-bleed .my-b2{border:1.5px solid var(--sp);color:var(--sp)}
+.my-bleed .my-b3{color:var(--sp)}
+.my-bleed .my-b1:hover{filter:brightness(1.12)}.my-bleed .my-b2:hover,.my-bleed .my-b3:hover{background:color-mix(in srgb,var(--sp) 10%,transparent)}
+.my-field label{font-size:14px;font-weight:600;display:block}
+.my-field input{margin-top:6px;width:100%;height:48px;border-radius:10px;border:1.5px solid var(--my-line);padding:0 14px;font:inherit;font-size:16px;color:var(--my-ink);background:#fff;transition:border-color .25s,box-shadow .25s}
+.my-field input:focus{outline:none;border-color:var(--sp);box-shadow:0 0 0 4px color-mix(in srgb,var(--sp) 18%,transparent)}
+.my-status{display:flex;gap:10px;flex-wrap:wrap}
+.my-status span{padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+@media (max-width:700px){.my-ds__box{padding:32px 22px}.my-spec{padding:22px}}
+</style>
+
+<section class="my-bleed my-ds" aria-labelledby="my-ds-h">
+  <div class="my-wrap my-ds__box my-rv">
+    <div>
+      <p class="my-ds__tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Design system</p>
+      <h2 class="my-h2" id="my-ds-h">Copart Design System</h2>
+      <p class="my-ds__p">[One sentence on the problem: for example, teams were rebuilding the same components and screens drifted apart. How do we give everyone one shared language?]</p>
+      <div class="my-pills"><span>Tokens and theming</span><span>Component library</span><span>Documentation</span></div>
+      <!-- Put plain numbers in data-count to animate them, e.g. data-count="120" data-suffix="+" -->
+      <div class="my-stats">
+        <div><b data-count="" data-suffix="">[00]</b><span>Components</span></div>
+        <div><b data-count="" data-suffix="">[00]</b><span>Teams using it</span></div>
+        <div><b data-count="" data-suffix="%">[00%]</b><span>[Your outcome]</span></div>
+      </div>
+      <a class="my-cta" href="/design-system">View case study</a>
+    </div>
+
+    <div class="my-spec" data-my-spec>
+      <div class="my-sw" role="group" aria-label="Try a theme colour">
+        <button type="button" style="background:#16201F" data-c="#16201F" aria-label="Ink" aria-pressed="false"></button>
+        <button type="button" style="background:#0F6B66" data-c="#0F6B66" aria-label="Teal" aria-pressed="true"></button>
+        <button type="button" style="background:#2F4AA8" data-c="#2F4AA8" aria-label="Blue" aria-pressed="false"></button>
+        <button type="button" style="background:#B4532A" data-c="#B4532A" aria-label="Orange" aria-pressed="false"></button>
+      </div>
+      <div class="my-type"><b>Aa</b><span>Display, heading, body, label</span></div>
+      <div class="my-btns"><button type="button" class="my-b1">Primary</button><button type="button" class="my-b2">Secondary</button><button type="button" class="my-b3">Text button</button></div>
+      <div class="my-field"><label for="my-lot">Lot number</label><input id="my-lot" type="text" placeholder="Search by lot or VIN"></div>
+      <div class="my-status">
+        <span style="background:#E3F1E4;color:#24603A">Approved</span>
+        <span style="background:#FBEFD9;color:#8A5A10">Needs review</span>
+        <span style="background:#F9E3E3;color:#9B2C2C">Rejected</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4: SELECTED EXPLORATIONS. Paste your image URLs into src="" and project links into href. -->
+<style>
+.my-exps{padding-top:0}
+.my-exgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px 40px;margin-top:64px}
+.my-ex .my-img{aspect-ratio:16/11;border-radius:18px;background:#141616;color:rgba(255,255,255,.45)}
+.my-ex:hover .my-img img{transform:scale(1.05)}
+.my-ex__head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 16px;margin-top:28px}
+.my-ex h3{font:400 36px/1.1 var(--my-serif);color:var(--my-accent)}
+.my-ex__link{color:var(--my-accent)!important;font-weight:600;font-size:17px;position:relative;padding-bottom:3px}
+.my-ex__link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:currentColor;transform-origin:left;transition:transform .35s var(--my-ease)}
+.my-ex__link:hover::after{transform:scaleX(.35)}
+.my-ex p{color:var(--my-muted);margin-top:12px}
+</style>
+
+<section class="my-bleed my-exps" id="explorations" aria-labelledby="my-ex-h">
+  <div class="my-wrap">
+    <p class="my-label my-rv">Selected explorations</p>
+    <h2 class="my-h2 my-rv" id="my-ex-h">Different problems. Different perspectives.</h2>
+    <p class="my-lede my-rv" style="--d:.08s">Exploring product ideas across health, community, accessibility and employee experiences.</p>
+
+    <div class="my-exgrid">
+      <article class="my-ex my-rv">
+        <a class="my-img" href="/funterest" tabindex="-1" aria-hidden="true"><span>Funterest image</span><img src="" alt=""></a>
+        <div class="my-ex__head"><h3>Funterest</h3><a class="my-ex__link" href="/funterest">Explore project</a></div>
+        <p>A social platform designed to help people discover physical activities, find others with similar interests, and turn shared interests into real-world plans.</p>
+      </article>
+      <article class="my-ex my-rv" style="--d:.1s">
+        <a class="my-img" href="/medikwik" tabindex="-1" aria-hidden="true"><span>Medikwik image</span><img src="" alt=""></a>
+        <div class="my-ex__head"><h3>Medikwik</h3><a class="my-ex__link" href="/medikwik">Explore project</a></div>
+        <p>A medication experience designed to help older adults manage recurring prescriptions and order medicines with greater independence.</p>
+      </article>
+      <article class="my-ex my-rv" style="--d:.2s">
+        <a class="my-img" href="/spotlight" tabindex="-1" aria-hidden="true"><span>Spotlight image</span><img src="" alt=""></a>
+        <div class="my-ex__head"><h3>Spotlight</h3><a class="my-ex__link" href="/spotlight">Explore project</a></div>
+        <p>An internal platform designed to give employees a space to share their work, recognize contributions, and make ongoing efforts more visible.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 5: 7+ YEARS (dark band). Numbers count up when they scroll into view. Replace [20XX] with your years. -->
+<style>
+.my-yrs{background:var(--my-ink);color:var(--my-bg)}
+.my-yrs .my-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:64px}
+.my-big{font:400 clamp(120px,14vw,170px)/.9 var(--my-serif);letter-spacing:-.03em;color:var(--my-glow)}
+.my-yrs h2{font:400 clamp(30px,3vw,40px)/1.12 var(--my-serif);margin-top:16px;max-width:20ch}
+.my-facts{display:flex;flex-wrap:wrap;gap:32px 56px;margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18)}
+.my-facts b{display:block;font:400 56px/1 var(--my-serif)}
+.my-facts > div > span{display:block;opacity:.72;margin-top:8px;max-width:22ch}
+.my-tl li{display:grid;grid-template-columns:140px 1fr;gap:24px;padding:24px 16px;margin:0 -16px;border-top:1px solid rgba(255,255,255,.18);border-radius:12px;transition:background-color .3s}
+.my-tl li:hover{background:rgba(255,255,255,.05)}
+.my-tl time{opacity:.72;font-variant-numeric:tabular-nums}
+.my-tl b{display:block;font-size:20px;font-weight:600}
+.my-tl span{opacity:.72}
+@media (max-width:560px){.my-tl li{grid-template-columns:1fr;gap:4px}}
+</style>
+
+<section class="my-bleed my-yrs" id="about" aria-labelledby="my-yrs-h">
+  <div class="my-wrap">
+    <div class="my-rv">
+      <p class="my-big" aria-hidden="true"><span data-count="7">7</span>+</p>
+      <h2 id="my-yrs-h"><span class="my-vh" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">7+ </span>years of designing for how people move, through buildings and through software</h2>
+      <div class="my-facts">
+        <div><b><span data-count="30">30</span>+</b><span>products shipped, from enterprise tools to mobile apps</span></div>
+        <div><b>WCAG</b><span>accessibility standards built into every design</span></div>
+      </div>
+    </div>
+    <ol class="my-tl">
+      <li class="my-rv"><time>2023 to now</time><div><b>UI/UX Designer</b><span>Copart, Dallas</span></div></li>
+      <li class="my-rv" style="--d:.08s"><time>[20XX]</time><div><b>MA, Interaction Design</b><span>SCAD</span></div></li>
+      <li class="my-rv" style="--d:.16s"><time>[20XX]</time><div><b>Designer</b><span>WB Solutions</span></div></li>
+      <li class="my-rv" style="--d:.24s"><time>[20XX]</time><div><b>Designer</b><span>Innocito</span></div></li>
+      <li class="my-rv" style="--d:.32s"><time>[20XX]</time><div><b>Bachelor's, Building Sciences</b><span>SPA Delhi</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- SECTION 6: SKILLS AND EXPERTISE. The icons draw themselves when they scroll into view. -->
+<style>
+.my-skgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:40px;margin-top:48px}
+.my-tile{height:176px;border-radius:20px;background:var(--my-soft);color:var(--my-accent);display:grid;place-items:center;margin-bottom:24px;transition:background-color .35s,color .35s,transform .4s var(--my-ease)}
+.my-tile svg{width:80px;height:80px;transition:transform .5s var(--my-ease)}
+.my-sk:hover .my-tile{background:var(--my-accent);color:var(--my-soft)}
+.my-sk:hover .my-tile svg{transform:scale(1.08) rotate(-3deg)}
+.my-js .my-tile path{stroke-dasharray:300;stroke-dashoffset:300;transition:stroke-dashoffset 1.6s var(--my-ease) .2s}
+.my-js .my-sk.is-in .my-tile path{stroke-dashoffset:0}
+.my-sk h3{font-size:21px;font-weight:600}
+.my-sk p{color:var(--my-muted);margin-top:10px;font-size:16px}
+.my-tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:48px}
+.my-tools span{padding:8px 16px;border-radius:999px;border:1px solid var(--my-line);font-size:15px;font-weight:500;transition:border-color .25s,background-color .25s}
+.my-tools span:hover{border-color:var(--my-accent);background:var(--my-soft)}
+</style>
+
+<section class="my-bleed" aria-labelledby="my-sk-h">
+  <div class="my-wrap">
+    <h2 class="my-h2 my-rv" id="my-sk-h">Skills and expertise</h2>
+    <div class="my-skgrid">
+      <div class="my-sk my-rv">
+        <div class="my-tile"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 8a12 12 0 1 0 0 24a12 12 0 1 0 0-24 M29 29 L40 40 M14 17h12 M14 22h8"/></svg></div>
+        <h3>UX research</h3><p>Interviews, contextual inquiry and usability testing that turn into decisions, not just reports.</p>
+      </div>
+      <div class="my-sk my-rv" style="--d:.1s">
+        <div class="my-tile"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10h36v24H6z M18 40h12 M24 34v6 M11 17h8v9h-8z M19 21.5h9 M28 17h9v9h-9z"/></svg></div>
+        <h3>Product and interaction design</h3><p>Complex workflows, enterprise tools and mobile apps, from flows to high-fidelity prototypes.</p>
+      </div>
+      <div class="my-sk my-rv" style="--d:.2s">
+        <div class="my-tile"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h14v14H8z M26 8h14v14H26z M8 26h14v14H8z M33 26a7 7 0 1 0 0 14a7 7 0 1 0 0-14"/></svg></div>
+        <h3>Design systems</h3><p>Tokens, components and documentation that keep many teams consistent.</p>
+      </div>
+      <div class="my-sk my-rv" style="--d:.3s">
+        <div class="my-tile"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 15 L7 24 L16 33 M32 15 L41 24 L32 33 M27 11 L21 37"/></svg></div>
+        <h3>Prototyping and code</h3><p>Interactive prototypes, plus HTML, CSS and JavaScript to work closely with developers.</p>
+      </div>
+    </div>
+    <div class="my-tools my-rv">
+      <span>Figma</span><span>FigJam</span><span>Prototyping</span><span>Usability testing</span><span>Design tokens</span><span>HTML/CSS/JS</span><span>AI-assisted design</span><span>[Your other tools]</span>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 7: QUOTE + FOOTER. Replace YOUR@EMAIL.COM (3 places) and the Instagram / résumé links. -->
+<style>
+.my-foot{border-top:1px solid var(--my-line);padding-bottom:40px}
+.my-quote{font:400 clamp(48px,6vw,88px)/1.02 var(--my-serif);letter-spacing:-.02em;max-width:16ch}
+.my-quote .my-w{display:inline-block;transition:opacity .7s var(--my-ease),transform .7s var(--my-ease),filter .7s;transition-delay:calc(var(--i)*90ms)}
+.my-js .my-foot blockquote:not(.is-in) .my-w{opacity:0;transform:translateY(.25em);filter:blur(4px)}
+.my-cite{color:var(--my-muted);margin-top:20px}
+.my-contact{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:32px;margin-top:96px;padding-top:40px;border-top:1px solid var(--my-line)}
+.my-contact__l > p{font-size:20px;font-weight:600}
+.my-mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:6px}
+.my-mail{font:400 clamp(28px,3vw,36px)/1.2 var(--my-serif);color:var(--my-accent)!important;overflow-wrap:anywhere;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat!important;transition:background-size .4s var(--my-ease)}
+.my-mail:hover{background-size:100% 1.5px!important}
+.my-copy{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--my-line)!important;font-weight:600;font-size:15px;transition:background-color .25s,border-color .25s,color .25s}
+.my-copy:hover{border-color:var(--my-accent)!important}
+.my-copy[data-done]{background:var(--my-accent)!important;border-color:var(--my-accent)!important;color:#fff!important}
+.my-flinks{display:flex;flex-wrap:wrap;gap:28px;font-weight:500}
+.my-flinks a{padding:10px 0}
+.my-flinks a:hover{color:var(--my-accent)}
+.my-legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--my-muted);font-size:14px;margin-top:48px}
+.my-legal a:hover{color:var(--my-ink)}
+</style>
+
+<footer class="my-bleed my-foot" id="contact">
+  <div class="my-wrap">
+    <blockquote>
+      <p class="my-quote" data-my-words>“Form ever follows function.”</p>
+      <p class="my-cite">Louis Sullivan, architect, 1896. Still how I start every project.</p>
+    </blockquote>
+    <div class="my-contact">
+      <div class="my-contact__l">
+        <p>Let's build something clear together.</p>
+        <div class="my-mailrow">
+          <a class="my-mail" href="mailto:YOUR@EMAIL.COM">YOUR@EMAIL.COM</a>
+          <button type="button" class="my-copy" data-my-copy="YOUR@EMAIL.COM">Copy email</button>
+        </div>
+        <p data-my-live aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p>
+      </div>
+      <div class="my-flinks">
+        <a href="https://www.linkedin.com/in/meghanayerra" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/YOUR-HANDLE" target="_blank" rel="noopener">Instagram</a>
+        <a href="/resume" target="_blank" rel="noopener">Résumé</a>
+      </div>
+    </div>
+    <div class="my-legal"><p>© <span data-my-year>2026</span> Meghana Yerra</p><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+
+<!--
+  MEGHANA YERRA PORTFOLIO, FOOTER CODE INJECTION (all motion and interactions)
+  Paste into: Code Injection > FOOTER. Each part skips itself if its section isn't on the page.
+-->
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  function once(el){ if(!el || el.dataset.myInit) return false; el.dataset.myInit = '1'; return true; }
+
+  /* 1. HERO: "complexity" letters start scattered and settle into place */
+  function hero(){
+    var h = document.querySelector('.my-hero'); if(!once(h)) return;
+    var cx = h.querySelector('[data-my-scatter]');
+    if(cx){
+      var t = cx.textContent; cx.textContent = '';
+      t.split('').forEach(function(ch, i){
+        var s = document.createElement('span'); s.className = 'my-ch'; s.textContent = ch;
+        s.style.setProperty('--i', i);
+        s.style.setProperty('--x', (Math.random()*1.6 - .8).toFixed(2) + 'em');
+        s.style.setProperty('--y', (Math.random()*.7 - .35).toFixed(2) + 'em');
+        s.style.setProperty('--r', (Math.random()*50 - 25).toFixed(0) + 'deg');
+        cx.appendChild(s);
+      });
+    }
+    var go = function(){ requestAnimationFrame(function(){ h.classList.add('is-ready'); }); };
+    (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(go);
+    setTimeout(go, 1500);
+    network(h);
+  }
+
+  /* HERO background: dots drift loosely on the left and lock into a grid on the right
+     and around the cursor. Pauses when off screen. */
+  function network(h){
+    var cv = h.querySelector('.my-net'); if(!cv || !cv.getContext) return;
+    var ctx = cv.getContext('2d'), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var W = 0, H = 0, pts = [], GAP = 64, mx = -9999, my = -9999, run = false, raf = 0, t0 = performance.now();
+    function size(){
+      var r = h.getBoundingClientRect(); W = r.width; H = r.height;
+      cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.round(Math.min(170, W * H / 8500));
+      pts = [];
+      for(var i = 0; i < n; i++){
+        var x = Math.random() * W, y = Math.random() * H;
+        pts.push({ x: x, y: y, bx: x, by: y, gx: Math.round(x / GAP) * GAP, gy: Math.round(y / GAP) * GAP,
+          a: Math.random() * 6.28, sp: .3 + Math.random() * .5, amp: 10 + Math.random() * 22, w: 0 });
+      }
+    }
+    function smooth(e0, e1, v){ v = Math.max(0, Math.min(1, (v - e0) / (e1 - e0))); return v * v * (3 - 2 * v); }
+    function frame(now){
+      var t = (now - t0) / 1000;
+      ctx.clearRect(0, 0, W, H);
+      for(var i = 0; i < pts.length; i++){
+        var p = pts[i];
+        var dx = p.bx + Math.cos(t * p.sp + p.a) * p.amp, dy = p.by + Math.sin(t * p.sp * 1.3 + p.a) * p.amp;
+        var target = smooth(W * .5, W * .9, p.bx);
+        var dm = Math.hypot(p.gx - mx, p.gy - my);
+        target = Math.max(target, 1 - smooth(60, 220, dm));
+        p.w += (target - p.w) * .06;
+        p.x = dx + (p.gx - dx) * p.w; p.y = dy + (p.gy - dy) * p.w;
+      }
+      for(i = 0; i < pts.length; i++){
+        for(var j = i + 1; j < pts.length; j++){
+          var a = pts[i], b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+          var lim = 70 + 60 * (1 - (a.w + b.w) / 2);
+          if(d < lim){
+            var straight = (a.w + b.w) / 2;
+            if(straight > .8 && Math.abs(a.x - b.x) > 3 && Math.abs(a.y - b.y) > 3) continue; /* grid keeps right angles */
+            ctx.strokeStyle = 'rgba(127,209,196,' + (0.28 * (1 - d / lim)).toFixed(3) + ')';
+            ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+          }
+        }
+      }
+      for(i = 0; i < pts.length; i++){
+        p = pts[i];
+        ctx.fillStyle = 'rgba(127,209,196,' + (.35 + p.w * .45).toFixed(2) + ')';
+        ctx.beginPath(); ctx.arc(p.x, p.y, 1.6 + p.w * 1.6, 0, 6.283); ctx.fill();
+      }
+      raf = run && !reduce ? requestAnimationFrame(frame) : 0;
+    }
+    size(); frame(performance.now());
+    var rt; addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(function(){ size(); if(!run || reduce) frame(performance.now()); }, 200); });
+    if(fine && !reduce){
+      h.addEventListener('pointermove', function(e){ var r = h.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; });
+      h.addEventListener('pointerleave', function(){ mx = my = -9999; });
+    }
+    if(reduce) return;
+    new IntersectionObserver(function(es){
+      run = es[0].isIntersecting;
+      if(run && !raf) raf = requestAnimationFrame(frame);
+    }).observe(h);
+  }
+
+  /* 2. Scroll reveals, icon drawing, quote words, number count-ups */
+  function reveals(){
+    var q = document.querySelector('[data-my-words]');
+    if(q && once(q)){
+      var words = q.textContent.split(' '); q.textContent = '';
+      words.forEach(function(w, i){
+        var s = document.createElement('span'); s.className = 'my-w'; s.style.setProperty('--i', i); s.textContent = w;
+        q.appendChild(s); if(i < words.length - 1) q.appendChild(document.createTextNode(' '));
+      });
+    }
+    var els = document.querySelectorAll('.my-rv:not([data-my-init]), .my-foot blockquote:not([data-my-init]), [data-count]:not([data-my-init])');
+    if(!('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('is-in'); }); return; }
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el = e.target; el.classList.add('is-in'); io.unobserve(el);
+        if(el.hasAttribute('data-count')) count(el);
+      });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: .15 });
+    els.forEach(function(e){ e.dataset.myInit = '1'; io.observe(e); });
+  }
+  function count(el){
+    var end = parseFloat(el.getAttribute('data-count')); if(isNaN(end)) return;
+    var suf = el.getAttribute('data-suffix') || '';
+    if(reduce){ el.textContent = end + suf; return; }
+    var t0 = performance.now(), dur = 1400;
+    (function step(now){
+      var k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = Math.round(end * e) + suf;
+      if(k < 1) requestAnimationFrame(step);
+    })(t0);
+  }
+
+  /* 3. Design system specimen: swatches retheme the buttons and field */
+  function spec(){
+    var s = document.querySelector('[data-my-spec]'); if(!once(s)) return;
+    var bs = s.querySelectorAll('.my-sw button');
+    bs.forEach(function(b){
+      b.addEventListener('click', function(){
+        s.style.setProperty('--sp', b.getAttribute('data-c'));
+        bs.forEach(function(o){ o.setAttribute('aria-pressed', String(o === b)); });
+      });
+    });
+  }
+
+  /* 4. Copy email with a visible confirmation */
+  function contact(){
+    var y = document.querySelector('[data-my-year]'); if(y) y.textContent = new Date().getFullYear();
+    var b = document.querySelector('[data-my-copy]'); if(!once(b)) return;
+    var live = document.querySelector('[data-my-live]'), label = b.textContent;
+    b.addEventListener('click', function(){
+      var v = b.getAttribute('data-my-copy');
+      var done = function(ok){
+        b.textContent = ok ? 'Copied' : 'Copy failed'; if(ok) b.setAttribute('data-done', '');
+        if(live) live.textContent = ok ? 'Email address copied' : 'Copy failed. The address is ' + v;
+        setTimeout(function(){ b.textContent = label; b.removeAttribute('data-done'); }, 2200);
+      };
+      try { navigator.clipboard.writeText(v).then(function(){ done(true); }, function(){ done(false); }); } catch(e){ done(false); }
+    });
+  }
+
+  function init(){ hero(); reveals(); spec(); contact(); }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  addEventListener('mercury:load', init); /* Squarespace 7.0 page loads */
+})();
+</script>
+
+</body></html>

@@ -1,0 +1,39 @@
+<!-- SECTION 4: SELECTED EXPLORATIONS. Paste your image URLs into src="" and project links into href. -->
+<style>
+.my-exps{padding-top:0}
+.my-exgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px 40px;margin-top:64px}
+.my-ex .my-img{aspect-ratio:16/11;border-radius:18px;background:#141616;color:rgba(255,255,255,.45)}
+.my-ex:hover .my-img img{transform:scale(1.05)}
+.my-ex__head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 16px;margin-top:28px}
+.my-ex h3{font:400 36px/1.1 var(--my-serif);color:var(--my-accent)}
+.my-ex__link{color:var(--my-accent)!important;font-weight:600;font-size:17px;position:relative;padding-bottom:3px}
+.my-ex__link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:currentColor;transform-origin:left;transition:transform .35s var(--my-ease)}
+.my-ex__link:hover::after{transform:scaleX(.35)}
+.my-ex p{color:var(--my-muted);margin-top:12px}
+</style>
+
+<section class="my-bleed my-exps" id="explorations" aria-labelledby="my-ex-h">
+  <div class="my-wrap">
+    <p class="my-label my-rv">Selected explorations</p>
+    <h2 class="my-h2 my-rv" id="my-ex-h">Different problems. Different perspectives.</h2>
+    <p class="my-lede my-rv" style="--d:.08s">Exploring product ideas across health, community, accessibility and employee experiences.</p>
+
+    <div class="my-exgrid">
+      <article class="my-ex my-rv">
+        <a class="my-img" href="/funterest" tabindex="-1" aria-hidden="true"><span>Funterest image</span><img src="" alt=""></a>
+        <div class="my-ex__head"><h3>Funterest</h3><a class="my-ex__link" href="/funterest">Explore project</a></div>
+        <p>A social platform designed to help people discover physical activities, find others with similar interests, and turn shared interests into real-world plans.</p>
+      </article>
+      <article class="my-ex my-rv" style="--d:.1s">
+        <a class="my-img" href="/medikwik" tabindex="-1" aria-hidden="true"><span>Medikwik image</span><img src="" alt=""></a>
+        <div class="my-ex__head"><h3>Medikwik</h3><a class="my-ex__link" href="/medikwik">Explore project</a></div>
+        <p>A medication experience designed to help older adults manage recurring prescriptions and order medicines with greater independence.</p>
+      </article>
+      <article class="my-ex my-rv" style="--d:.2s">
+        <a class="my-img" href="/spotlight" tabindex="-1" aria-hidden="true"><span>Spotlight image</span><img src="" alt=""></a>
+        <div class="my-ex__head"><h3>Spotlight</h3><a class="my-ex__link" href="/spotlight">Explore project</a></div>
+        <p>An internal platform designed to give employees a space to share their work, recognize contributions, and make ongoing efforts more visible.</p>
+      </article>
+    </div>
+  </div>
+</section>

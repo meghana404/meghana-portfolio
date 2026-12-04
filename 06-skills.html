@@ -1,0 +1,42 @@
+<!-- SECTION 6: SKILLS AND EXPERTISE. The icons draw themselves when they scroll into view. -->
+<style>
+.my-skgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:40px;margin-top:48px}
+.my-tile{height:176px;border-radius:20px;background:var(--my-soft);color:var(--my-accent);display:grid;place-items:center;margin-bottom:24px;transition:background-color .35s,color .35s,transform .4s var(--my-ease)}
+.my-tile svg{width:80px;height:80px;transition:transform .5s var(--my-ease)}
+.my-sk:hover .my-tile{background:var(--my-accent);color:var(--my-soft)}
+.my-sk:hover .my-tile svg{transform:scale(1.08) rotate(-3deg)}
+.my-js .my-tile path{stroke-dasharray:300;stroke-dashoffset:300;transition:stroke-dashoffset 1.6s var(--my-ease) .2s}
+.my-js .my-sk.is-in .my-tile path{stroke-dashoffset:0}
+.my-sk h3{font-size:21px;font-weight:600}
+.my-sk p{color:var(--my-muted);margin-top:10px;font-size:16px}
+.my-tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:48px}
+.my-tools span{padding:8px 16px;border-radius:999px;border:1px solid var(--my-line);font-size:15px;font-weight:500;transition:border-color .25s,background-color .25s}
+.my-tools span:hover{border-color:var(--my-accent);background:var(--my-soft)}
+</style>
+
+<section class="my-bleed" aria-labelledby="my-sk-h">
+  <div class="my-wrap">
+    <h2 class="my-h2 my-rv" id="my-sk-h">Skills and expertise</h2>
+    <div class="my-skgrid">
+      <div class="my-sk my-rv">
+        <div class="my-tile"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 8a12 12 0 1 0 0 24a12 12 0 1 0 0-24 M29 29 L40 40 M14 17h12 M14 22h8"/></svg></div>
+        <h3>UX research</h3><p>Interviews, contextual inquiry and usability testing that turn into decisions, not just reports.</p>
+      </div>
+      <div class="my-sk my-rv" style="--d:.1s">
+        <div class="my-tile"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10h36v24H6z M18 40h12 M24 34v6 M11 17h8v9h-8z M19 21.5h9 M28 17h9v9h-9z"/></svg></div>
+        <h3>Product and interaction design</h3><p>Complex workflows, enterprise tools and mobile apps, from flows to high-fidelity prototypes.</p>
+      </div>
+      <div class="my-sk my-rv" style="--d:.2s">
+        <div class="my-tile"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h14v14H8z M26 8h14v14H26z M8 26h14v14H8z M33 26a7 7 0 1 0 0 14a7 7 0 1 0 0-14"/></svg></div>
+        <h3>Design systems</h3><p>Tokens, components and documentation that keep many teams consistent.</p>
+      </div>
+      <div class="my-sk my-rv" style="--d:.3s">
+        <div class="my-tile"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 15 L7 24 L16 33 M32 15 L41 24 L32 33 M27 11 L21 37"/></svg></div>
+        <h3>Prototyping and code</h3><p>Interactive prototypes, plus HTML, CSS and JavaScript to work closely with developers.</p>
+      </div>
+    </div>
+    <div class="my-tools my-rv">
+      <span>Figma</span><span>FigJam</span><span>Prototyping</span><span>Usability testing</span><span>Design tokens</span><span>HTML/CSS/JS</span><span>AI-assisted design</span><span>[Your other tools]</span>
+    </div>
+  </div>
+</section>

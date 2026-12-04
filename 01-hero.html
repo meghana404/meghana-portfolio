@@ -1,0 +1,73 @@
+<!-- SECTION 1: HERO (dark). Paste into a Code block in the first section of your home page. -->
+<style>
+.my-hero{background:var(--my-ink);color:var(--my-bg);padding-top:0;padding-bottom:112px;overflow:hidden;isolation:isolate;min-height:100svh;display:flex;flex-direction:column}
+.my-hero .my-wrap{width:100%;position:relative;z-index:1;display:flex;flex-direction:column;flex:1}
+.my-net{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.my-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:28px 0}
+.my-logo{font:400 32px/1 var(--my-serif);letter-spacing:-.02em}
+.my-logo span{color:var(--my-glow)}
+.my-links{display:flex;flex-wrap:wrap;gap:4px 32px;font-weight:500;font-size:16px}
+.my-links a{position:relative;padding:10px 0}
+.my-links a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:1.5px;background:var(--my-glow);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--my-ease)}
+.my-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.my-social{display:flex;gap:10px}
+.my-social a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;font-weight:700;font-size:15px;transition:background-color .25s,border-color .25s,color .25s}
+.my-social a:hover{background:var(--my-glow);border-color:var(--my-glow);color:var(--my-ink)}
+.my-social svg{width:18px;height:18px}
+
+.my-hero__body{margin-top:auto;padding-top:96px}
+.my-hero h1{font:400 clamp(54px,7.4vw,108px)/1 var(--my-serif);letter-spacing:-.02em}
+.my-line{display:block;overflow:hidden;padding-bottom:.08em}
+.my-line > span{display:inline-block;transition:transform 1s var(--my-ease);transition-delay:var(--d,0s)}
+.my-cx{color:var(--my-glow);letter-spacing:.06em;white-space:nowrap}
+.my-cx .my-ch{display:inline-block;transition:transform 1.1s var(--my-ease),opacity .6s;transition-delay:calc(.55s + var(--i)*35ms)}
+
+.my-hero__row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:32px 56px;margin-top:72px;padding-top:32px;position:relative}
+.my-hero__row::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(255,255,255,.18);transform-origin:left;transition:transform 1.2s var(--my-ease) .9s}
+.my-hero__row > *{transition:opacity .8s var(--my-ease),transform .8s var(--my-ease);transition-delay:calc(1.1s + var(--i,0)*.12s)}
+.my-hi{font-size:20px;font-weight:600;line-height:1.4;max-width:18ch}
+.my-sum{font-size:18px;color:rgba(255,255,255,.74);max-width:46ch}
+.my-roles p{color:rgba(255,255,255,.74)}
+.my-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.my-chips span{padding:10px 20px;border-radius:999px;background:rgba(255,255,255,.08);color:var(--my-soft);font-weight:600;transition:background-color .25s,color .25s}
+.my-chips span:hover{background:var(--my-glow);color:var(--my-ink)}
+
+/* load sequence, only with JS */
+.my-js .my-hero:not(.is-ready) .my-line > span{transform:translateY(105%)}
+.my-js .my-hero:not(.is-ready) .my-ch{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:.2}
+.my-js .my-hero:not(.is-ready) .my-hero__row::before{transform:scaleX(0)}
+.my-js .my-hero:not(.is-ready) .my-hero__row > *{opacity:0;transform:translateY(14px)}
+
+@media (max-width:760px){.my-links{display:none}.my-hero__body{padding-top:64px}.my-hero{min-height:0}}
+</style>
+
+<header class="my-bleed my-hero" id="top">
+  <canvas class="my-net" aria-hidden="true"></canvas>
+  <div class="my-wrap">
+    <nav class="my-nav" aria-label="Main">
+      <a class="my-logo" href="#top" aria-label="Meghana Yerra, home">my<span>.</span></a>
+      <div class="my-links"><a href="#work">Work</a><a href="#about">About</a><a href="#explorations">Explorations</a><a href="#contact">Contact</a></div>
+      <div class="my-social">
+        <a href="mailto:YOUR@EMAIL.COM" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a href="https://www.linkedin.com/in/meghanayerra" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        <a href="https://www.instagram.com/YOUR-HANDLE" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+      </div>
+    </nav>
+
+    <div class="my-hero__body">
+      <h1 aria-label="Turning complexity into clear structure">
+        <span class="my-line" aria-hidden="true"><span style="--d:.1s">Turning <span class="my-cx" data-my-scatter>complexity</span></span></span>
+        <span class="my-line" aria-hidden="true"><span style="--d:.22s">into clear</span></span>
+        <span class="my-line" aria-hidden="true"><span style="--d:.34s">structure</span></span>
+      </h1>
+      <div class="my-hero__row">
+        <p class="my-hi" style="--i:0">Hi, I'm Meghana, a product designer in Dallas.</p>
+        <p class="my-sum" style="--i:1">I find clarity in messy, complex problems. I combine research, systems thinking and AI to explore ideas, move faster and make better-informed design decisions.</p>
+        <div class="my-roles" style="--i:2">
+          <p>Open to roles in</p>
+          <div class="my-chips"><span>UX/UI design</span><span>Product design</span><span>UX research</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

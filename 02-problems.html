@@ -1,0 +1,67 @@
+<!-- SECTION 2: PROBLEMS I'M SOLVING (4 projects)
+     For each card: change href to the project page, and paste your image URL into src="". -->
+<style>
+.my-proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:32px;margin-top:56px}
+.my-card{display:flex;flex-direction:column;border-radius:28px;background:var(--my-soft);overflow:hidden;
+  transition:transform .5s var(--my-ease),box-shadow .5s var(--my-ease)}
+.my-card .my-img{aspect-ratio:16/10;background:rgba(0,0,0,.06);color:rgba(22,32,31,.6)}
+.my-card__txt{padding:40px 48px 48px}
+.my-org{font-size:15px;font-weight:600;color:var(--my-muted)}
+.my-card h3{font:400 clamp(32px,3.2vw,42px)/1.05 var(--my-serif);letter-spacing:-.01em;margin-top:10px}
+.my-card__q{font-size:18px;margin-top:16px;max-width:42ch}
+.my-go{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-weight:600;font-size:18px;color:var(--my-accent)}
+.my-go svg{width:20px;height:20px;transition:transform .35s var(--my-ease)}
+.my-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(22,32,31,.45)}
+.my-card:hover .my-img img{transform:scale(1.04)}
+.my-card:hover .my-go svg{transform:translateX(6px)}
+@media (max-width:700px){.my-card__txt{padding:28px 24px 32px}}
+</style>
+
+<section class="my-bleed" id="work" aria-labelledby="my-work-h">
+  <div class="my-wrap">
+    <h2 class="my-h2 my-rv" id="my-work-h">Problems I'm solving</h2>
+    <p class="my-lede my-rv" style="--d:.08s">Four projects where the work was less about screens and more about untangling how people actually get things done.</p>
+
+    <div class="my-proj">
+      <a class="my-card my-rv" href="/dmv-payment-automation">
+        <div class="my-img"><span>DMV Payment Automation image</span><img src="" alt="DMV Payment Automation screens"></div>
+        <div class="my-card__txt">
+          <p class="my-org">Copart, lead designer</p>
+          <h3>DMV Payment Automation</h3>
+          <p class="my-card__q">Reconciling DMV invoices was slow, manual work. How do we automate it without taking control away from the people who check it?</p>
+          <span class="my-go">Enter password <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+
+      <a class="my-card my-rv" style="--d:.1s" href="/ai-image-review">
+        <div class="my-img"><span>AI Image Review image</span><img src="" alt="AI Image Review screens"></div>
+        <div class="my-card__txt">
+          <p class="my-org">Copart</p>
+          <h3>AI Image Review</h3>
+          <p class="my-card__q">AI flags vehicle photos, but people still decide. How do we help reviewers trust, check and correct it quickly?</p>
+          <span class="my-go">Enter password <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+
+      <a class="my-card my-rv" href="/g2-lot-maintenance">
+        <div class="my-img"><span>G2 Lot Maintenance image</span><img src="" alt="G2 Lot Maintenance screens"></div>
+        <div class="my-card__txt">
+          <p class="my-org">Copart internal portal</p>
+          <h3>G2 Lot Maintenance</h3>
+          <p class="my-card__q">An information-heavy lot page that people know by heart. How do we make it clearer without breaking their habits?</p>
+          <span class="my-go">Enter password <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+
+      <a class="my-card my-rv" style="--d:.1s" href="/project-four">
+        <div class="my-img"><span>Project four image</span><img src="" alt="Project four screens"></div>
+        <div class="my-card__txt">
+          <p class="my-org">[Company]</p>
+          <h3>[Project four]</h3>
+          <p class="my-card__q">[The problem in one or two sentences, ending with the question you set out to answer.]</p>
+          <span class="my-go">Enter password <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>

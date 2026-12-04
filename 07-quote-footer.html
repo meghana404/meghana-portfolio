@@ -1,0 +1,46 @@
+<!-- SECTION 7: QUOTE + FOOTER. Replace YOUR@EMAIL.COM (3 places) and the Instagram / résumé links. -->
+<style>
+.my-foot{border-top:1px solid var(--my-line);padding-bottom:40px}
+.my-quote{font:400 clamp(48px,6vw,88px)/1.02 var(--my-serif);letter-spacing:-.02em;max-width:16ch}
+.my-quote .my-w{display:inline-block;transition:opacity .7s var(--my-ease),transform .7s var(--my-ease),filter .7s;transition-delay:calc(var(--i)*90ms)}
+.my-js .my-foot blockquote:not(.is-in) .my-w{opacity:0;transform:translateY(.25em);filter:blur(4px)}
+.my-cite{color:var(--my-muted);margin-top:20px}
+.my-contact{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:32px;margin-top:96px;padding-top:40px;border-top:1px solid var(--my-line)}
+.my-contact__l > p{font-size:20px;font-weight:600}
+.my-mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:6px}
+.my-mail{font:400 clamp(28px,3vw,36px)/1.2 var(--my-serif);color:var(--my-accent)!important;overflow-wrap:anywhere;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat!important;transition:background-size .4s var(--my-ease)}
+.my-mail:hover{background-size:100% 1.5px!important}
+.my-copy{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--my-line)!important;font-weight:600;font-size:15px;transition:background-color .25s,border-color .25s,color .25s}
+.my-copy:hover{border-color:var(--my-accent)!important}
+.my-copy[data-done]{background:var(--my-accent)!important;border-color:var(--my-accent)!important;color:#fff!important}
+.my-flinks{display:flex;flex-wrap:wrap;gap:28px;font-weight:500}
+.my-flinks a{padding:10px 0}
+.my-flinks a:hover{color:var(--my-accent)}
+.my-legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--my-muted);font-size:14px;margin-top:48px}
+.my-legal a:hover{color:var(--my-ink)}
+</style>
+
+<footer class="my-bleed my-foot" id="contact">
+  <div class="my-wrap">
+    <blockquote>
+      <p class="my-quote" data-my-words>“Form ever follows function.”</p>
+      <p class="my-cite">Louis Sullivan, architect, 1896. Still how I start every project.</p>
+    </blockquote>
+    <div class="my-contact">
+      <div class="my-contact__l">
+        <p>Let's build something clear together.</p>
+        <div class="my-mailrow">
+          <a class="my-mail" href="mailto:YOUR@EMAIL.COM">YOUR@EMAIL.COM</a>
+          <button type="button" class="my-copy" data-my-copy="YOUR@EMAIL.COM">Copy email</button>
+        </div>
+        <p data-my-live aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p>
+      </div>
+      <div class="my-flinks">
+        <a href="https://www.linkedin.com/in/meghanayerra" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/YOUR-HANDLE" target="_blank" rel="noopener">Instagram</a>
+        <a href="/resume" target="_blank" rel="noopener">Résumé</a>
+      </div>
+    </div>
+    <div class="my-legal"><p>© <span data-my-year>2026</span> Meghana Yerra</p><a href="#top">Back to top</a></div>
+  </div>
+</footer>
